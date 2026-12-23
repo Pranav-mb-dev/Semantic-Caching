@@ -1,0 +1,17 @@
+# Virtual environment
+.venv/
+venv/
+
+# Cloned third-party upstream repositories (re-clone via README instructions)
+repos/
+
+# Python caches
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+
+# OS / editor files
+.DS_Store
+Thumbs.db
+*.tmp
